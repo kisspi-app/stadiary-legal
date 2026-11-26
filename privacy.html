@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="iPhoneアプリ「Stadiary ― スタジアムコレクション」のプライバシーポリシー / Privacy Policy for the iPhone app Stadiary">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Stadiary Privacy Policy</title>
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  :root{
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --surface-line: #e2e6eb;
+    --ink: #0e1317;
+    --ink-soft: #5c6773;
+    --ink-faint: #8a939c;
+    --teal: #0b57d0;
+    --teal-deep: #0c3c8c;
+    --teal-wash: #e6eefb;
+    --coral: #0f6b43;
+    --coral-wash: #e3f1e9;
+    --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+    --font-body: "Noto Sans JP", "Hiragino Sans", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #0b0d10;
+      --surface: #171a1f;
+      --surface-line: #2a2f36;
+      --ink: #eef3f0;
+      --ink-soft: #b6c4bd;
+      --ink-faint: #7d8d86;
+      --teal: #7aa7ff;
+      --teal-deep: #cfe0ff;
+      --teal-wash: #1a2740;
+      --coral: #6fd19a;
+      --coral-wash: #17301f;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #0b0d10;
+    --surface: #171a1f;
+    --surface-line: #2a2f36;
+    --ink: #eef3f0;
+    --ink-soft: #b6c4bd;
+    --ink-faint: #7d8d86;
+    --teal: #7aa7ff;
+    --teal-deep: #cfe0ff;
+    --teal-wash: #1a2740;
+    --coral: #6fd19a;
+    --coral-wash: #17301f;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.85;
+    padding-inline: 20px;
+    padding-block: 40px;
+  }
+  main{
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .mark{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom: 28px;
+  }
+  .mark svg{ width:44px; height:44px; flex-shrink:0; }
+  .mark .name{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--teal-deep);
+    letter-spacing: .02em;
+  }
+  .mark .sub{
+    font-size: .78rem;
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    letter-spacing: .04em;
+  }
+
+  header.hero{
+    border-bottom: 1px solid var(--surface-line);
+    padding-bottom: 28px;
+    margin-bottom: 32px;
+  }
+  h1{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.6rem, 5vw, 2.15rem);
+    color: var(--ink);
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px 20px;
+    font-size: .85rem;
+    color: var(--ink-soft);
+  }
+  .meta span{ font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink-faint); }
+
+  .lede{
+    background: var(--teal-wash);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    color: var(--ink);
+    font-size: .96rem;
+    margin-bottom: 36px;
+  }
+  .lede strong{ color: var(--teal-deep); }
+
+  section{
+    margin-bottom: 34px;
+  }
+  section h2{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--teal-deep);
+    display:flex;
+    align-items:baseline;
+    gap: 10px;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  section h2 .num{
+    font-family: var(--font-mono);
+    font-size: .78rem;
+    color: var(--coral);
+    background: var(--coral-wash);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-variant-numeric: tabular-nums;
+  }
+  section p{ margin: 0 0 12px; color: var(--ink); max-width: 62ch; }
+  section p.soft{ color: var(--ink-soft); font-size: .92rem; }
+  section ul{ margin: 0 0 12px; padding-left: 1.3em; }
+  section li{ margin-bottom: 8px; max-width: 60ch; }
+  section li::marker{ color: var(--teal); }
+
+  .card{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card + .card{ margin-top: 12px; }
+  .card .label{
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 4px;
+  }
+  .card .value{ color: var(--ink); font-size: .95rem; }
+
+  a{ color: var(--teal); text-decoration-color: var(--surface-line); text-underline-offset: 3px; }
+  a:hover{ text-decoration-color: var(--teal); }
+
+  .contact{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 16px;
+    padding: 24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    align-items:center;
+    justify-content: space-between;
+  }
+  .contact .who{ font-family: var(--font-display); font-weight:700; font-size:1.05rem; }
+  .contact .mail{
+    font-family: var(--font-mono);
+    font-size: .95rem;
+    color: var(--teal-deep);
+    background: var(--teal-wash);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+
+  footer{
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--surface-line);
+    color: var(--ink-faint);
+    font-size: .8rem;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .langs{ display:flex; gap:8px; margin: -12px 0 28px; font-size:.85rem; }
+  .langs a{ padding:4px 12px; border:1px solid var(--surface-line); border-radius:999px; text-decoration:none; background:var(--surface); }
+  .en-block{ margin-top: 56px; padding-top: 36px; border-top: 2px solid var(--surface-line); }
+  .en-block h1{ font-family: var(--font-body); }
+
+  @media (max-width: 480px){
+    .contact{ flex-direction:column; align-items:flex-start; }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <div class="mark">
+    <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="2" y="2" width="40" height="40" rx="11" fill="#0b57d0"/>
+      <rect x="9" y="13" width="26" height="18" rx="3" fill="#0f6b43" stroke="#ffffff" stroke-width="1.6"/>
+      <line x1="22" y1="13" x2="22" y2="31" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="22" cy="22" r="3.6" stroke="#ffffff" stroke-width="1.4" fill="none"/>
+    </svg>
+    <div>
+      <div class="name">Stadiary ― スタジアムコレクション</div>
+      <div class="sub">com.colorofdays.stadiary</div>
+    </div>
+  </div>
+
+  <nav class="langs" aria-label="Language">
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+
+  <div id="ja" lang="ja">
+  <header class="hero">
+    <h1>プライバシーポリシー</h1>
+    <div class="meta">
+      <span>制定日 2026-11-26</span>
+      <span>開発 colorofdays(個人開発)</span>
+    </div>
+  </header>
+
+  <div class="lede">
+    <strong>要点:</strong> Stadiaryは、アカウント登録やログインを必要としません。登録した写真・訪問の記録・メモは、お使いの端末内(iCloudで同期をオンにした場合は、あなた自身のiCloud)にだけ保存され、開発者のサーバーへ送られることはありません。写真の撮影日や撮影場所の読み取り、近くのスタジアムの判定も、すべて端末内で行います。なお、広告の表示・購入処理・地図の表示については、下記の範囲で外部との通信が発生します。
+  </div>
+
+  <section>
+    <h2><span class="num">01</span>収集する情報</h2>
+    <p>Stadiaryは、氏名・メールアドレスなどの個人情報の入力や登録を求めません。開発者が独自のサーバーを持つことはなく、あなたが登録した情報を開発者が取得することはありません。</p>
+    <p>アプリには、次の情報が保存されます。保存先は端末内(と、iCloudで同期をオンにした場合はあなた自身のiCloud)だけです。</p>
+    <ul>
+      <li>登録した写真(容量を抑えるため縮小して保存します)と、その撮影日</li>
+      <li>訪問の記録(訪問した会場、日付、対戦カード・スコア・応援したチーム・メモなど、あなたが入力したもの)</li>
+      <li>会場ごとの自分用メモ、自分で追加した会場の名前と地図上の位置</li>
+      <li>マイスタジアム、表示する文字、チームカラー、デザインなどの設定</li>
+    </ul>
+    <p class="soft">写真の撮影場所(位置情報)は、写真に記録されている情報を端末内で読み取り、近くのスタジアムの候補を出すためにだけ使います。写真の位置情報そのものを保存したり、外部に送ったりすることはありません。また、本アプリは現在地(端末の位置情報サービス)を使用しません。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>端末の権限について</h2>
+    <div class="card">
+      <div class="label">写真(選んだ写真)</div>
+      <div class="value">「写真から登録」やヘッダーの写真を選ぶときは、iOS標準の写真ピッカーを使います。この場合、写真ライブラリ全体へのアクセス許可は必要なく、あなたが選んだ写真だけがアプリに渡されます。</div>
+    </div>
+    <div class="card">
+      <div class="label">写真ライブラリ(フルアクセス)</div>
+      <div class="value">任意の機能「過去の写真から探す」を使うときにだけ、写真ライブラリへのアクセスを求めます。写真の撮影場所と撮影日をもとに、スタジアムの近く(約300m以内)で撮られた写真を端末内で探し、訪問したかもしれない会場の候補を表示します。調べた写真は外部に送られません。図鑑に追加するのは、あなたが選んだ会場と、その日の写真の一部だけです。許可しなくても、他の機能はすべて使えます。</div>
+    </div>
+    <div class="card">
+      <div class="label">写真への追加</div>
+      <div class="value">作成した共有カードの画像を写真アプリに保存するときにだけ、写真への追加の許可を求めます(追加のみで、写真ライブラリの写真を読み取ることはありません)。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>iCloudでの同期とバックアップ</h2>
+    <p>設定で「iCloudで同期」をオンにすると、写真・記録・設定が、あなた自身のiCloud(AppleのCloudKitの個人用の領域)に保存され、同じApple IDでサインインしている別のiPhoneに引き継がれます。この領域はあなたのApple IDに属し、開発者が中身を見ることはできません。同期はAppleのサービスとして処理されます。オフにしても、端末内の記録はそのまま残ります。</p>
+    <p class="soft">「バックアップを書き出す」を使うと、記録と写真をひとつのファイルにまとめ、あなたが選んだ場所(「ファイル」アプリなど)に保存します。このファイルの保存先と管理は、あなたにお任せします。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>地図の表示について</h2>
+    <p>「地図と統計」「会場を追加」の地図や、会場の場所をAppleマップで開く機能には、Appleの地図サービス(MapKit)を使います。地図を表示するために、表示している範囲の地図データをAppleから受け取る通信が発生します。詳しくはAppleのプライバシーポリシーをご確認ください。</p>
+    <p><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple プライバシーポリシー(apple.com)</a></p>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>広告について(Google AdMob)</h2>
+    <p>無料版では、Google AdMobによるバナー広告を表示しています。本アプリはApp Tracking Transparency(ATT)の許可リクエストを行わず、常に非パーソナライズ広告(npa=1)のみを配信します。このため、他社アプリやウェブサイトをまたいだ広告目的のトラッキングは行われません。</p>
+    <p>一方で、非パーソナライズ広告であっても、広告の配信・表示回数の計測・不正防止などの目的で、Google社がIPアドレス、広告関連の識別子・デバイス識別子、おおよその位置情報(IPアドレスに基づくもの)、機種やOSバージョンなどのデバイス情報を取得する場合があります。詳細はGoogleのプライバシーポリシーをご確認ください。</p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー(policies.google.com)</a></p>
+    <p class="soft">英国など、法令で同意が必要な地域では、Googleの同意画面(User Messaging Platform)を表示します。同意の内容は、アプリの「設定」→「広告の設定」から見直せます。プレミアム(アプリ内課金)をご購入いただくと、広告は表示されなくなります。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>アプリ内購入について</h2>
+    <p>プレミアム(買い切り)の購入は、Appleの提供するStoreKitを通じて処理されます。お支払い情報(クレジットカード番号など)は開発者側で取得・保存することはなく、すべてAppleが管理します。購入状況の確認や復元も、Appleのアカウントに基づいて行われます。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>第三者への情報提供</h2>
+    <p>上記の地図の表示(Apple)、iCloudでの同期(Apple)、広告配信(Google AdMob)、アプリ内課金(Apple)に関する範囲を除き、開発者が取得する個人情報は存在せず、第三者への提供・共有も行いません。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span>データの削除</h2>
+    <p>訪問の記録や写真は、アプリ内でいつでも削除できます。アプリを削除すると、端末内のデータもすべて削除されます。iCloudで同期をオンにしていた場合、iCloudに保存されたデータは、iPhoneの「設定」→「Apple ID」→「iCloud」→「アカウントのストレージを管理」から削除できます。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">09</span>お子様のプライバシー</h2>
+    <p>本アプリは特定の年齢層(お子様)を対象としたものではなく、氏名や生年月日などの入力を求める機能も設けていません。13歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>準拠法・開示等のご請求</h2>
+    <p>本ポリシーは日本法に基づいて解釈されるものとします。ご自身に関する情報の開示・訂正・利用停止等をご希望の場合は、13節の問い合わせ先までご連絡ください。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>診断・クラッシュデータについて</h2>
+    <p>開発者独自の解析・クラッシュ解析SDKは組み込んでいませんが、Appleの提供する標準的なクラッシュレポート機能を通じて、匿名化された診断情報が収集される場合があります。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12</span>プライバシーポリシーの変更</h2>
+    <p>法令の変更や機能追加に伴い、本ポリシーの内容を変更する場合があります。変更する際は、本ページの「最終更新」日付を更新するとともに、広告や課金・同期に関わる重要な変更については、アプリ内の案内等でも周知するよう努めます。</p>
+    <p class="soft">本ポリシーは日本語版と英語版を提供しています。内容に相違がある場合は、日本語版を優先します。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">13</span>お問い合わせ</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays(Stadiary 開発者)</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">個人開発者(日本在住)が運営しています。本アプリに関するご質問・不具合のご連絡は下記までお願いします</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+
+  </div>
+
+  <div id="en" lang="en" class="en-block">
+  <header class="hero">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <span>Effective 2026-11-26</span>
+      <span>Developer: colorofdays (independent developer)</span>
+    </div>
+  </header>
+
+  <div class="lede">
+    <strong>Summary:</strong> Stadiary does not require an account or sign-in. The photos, visit records, and notes you add are stored only on your device (and, if you turn on iCloud sync, in your own iCloud). They are never sent to the developer's servers. Reading the date and location of your photos and finding nearby stadiums are done entirely on your device. Network communication does occur for ads, purchases, and showing maps, as described below.
+  </div>
+
+  <section>
+    <h2><span class="num">01</span>Information we collect</h2>
+    <p>Stadiary does not ask you to enter or register personal information such as your name or email address. The developer has no servers of its own and does not obtain the information you add.</p>
+    <p>The app stores the following only on your device (and in your own iCloud if iCloud sync is on):</p>
+    <ul>
+      <li>Photos you add (resized to save space) and the dates they were taken</li>
+      <li>Visit records (the venue, date, and anything you enter, such as the match, score, the team you supported, and notes)</li>
+      <li>Your notes for each venue, and the names and map positions of venues you add yourself</li>
+      <li>Settings such as your My Stadium, header text, team color, and design</li>
+    </ul>
+    <p class="soft">The location recorded in a photo is read on your device only to suggest nearby stadiums. The photo's location itself is not saved or sent anywhere. The app does not use your current location (Location Services).</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>Device permissions</h2>
+    <div class="card">
+      <div class="label">Photos (selected photos)</div>
+      <div class="value">"Add from Photos" and choosing header photos use the standard iOS photo picker. This does not require access to your whole photo library; only the photos you select are passed to the app.</div>
+    </div>
+    <div class="card">
+      <div class="label">Photo library (full access)</div>
+      <div class="value">The app asks for photo library access only when you use the optional "Find in past photos" feature. It searches on your device for photos taken near stadiums (within about 300 m), based on each photo's location and date, and shows venues you may have visited. The photos it checks are not sent anywhere. Only the venues you choose, and some photos from those days, are added. All other features work without this permission.</div>
+    </div>
+    <div class="card">
+      <div class="label">Add to Photos</div>
+      <div class="value">The app asks for permission to add photos only when you save a share card image to the Photos app (add-only; the app never reads the photos in your library).</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>iCloud sync and backups</h2>
+    <p>If you turn on "Sync with iCloud" in Settings, your photos, records, and settings are stored in your own iCloud (the private area of Apple's CloudKit) and carried over to other iPhones signed in with the same Apple ID. This area belongs to your Apple ID, and the developer cannot see its contents. Syncing is handled by Apple. If you turn it off, the records on your device remain.</p>
+    <p class="soft">"Export backup" saves your records and photos as a single file in a location you choose (such as the Files app). You are responsible for where that file is stored.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>Maps</h2>
+    <p>The maps in "Map & Stats" and "Add venue", and opening a venue in Apple Maps, use Apple's map service (MapKit). To show maps, the app receives map data for the area being displayed from Apple. Please see Apple's Privacy Policy for details.</p>
+    <p><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy (apple.com)</a></p>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>Ads (Google AdMob)</h2>
+    <p>The free version shows banner ads from Google AdMob. The app does not request App Tracking Transparency (ATT) permission and always requests non-personalized ads only (npa=1). Therefore, no tracking for advertising purposes across other companies' apps or websites is performed.</p>
+    <p>Even for non-personalized ads, Google may collect information such as your IP address, advertising-related and device identifiers, approximate location (based on IP address), and device information such as model and OS version, for purposes including ad delivery, measuring impressions, and preventing fraud. Please see Google's Privacy Policy for details.</p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy (policies.google.com)</a></p>
+    <p class="soft">In regions where consent is required by law, such as the United Kingdom, Google's consent form (User Messaging Platform) is shown. You can review your choices in the app under Settings → Ad settings. If you purchase Premium (in-app purchase), ads are no longer shown.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>In-app purchases</h2>
+    <p>Premium (one-time purchase) is processed through Apple's StoreKit. The developer does not obtain or store payment information (such as credit card numbers); it is managed by Apple. Checking and restoring purchases are based on your Apple account.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>Sharing with third parties</h2>
+    <p>Apart from maps (Apple), iCloud sync (Apple), ad delivery (Google AdMob), and in-app purchases (Apple) described above, the developer does not obtain any personal information and does not provide or share it with third parties.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span>Deleting your data</h2>
+    <p>You can delete visit records and photos in the app at any time. Deleting the app removes all data on your device. If you used iCloud sync, data stored in iCloud can be deleted from Settings → [your name] → iCloud → Manage Account Storage on your iPhone.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">09</span>Children's privacy</h2>
+    <p>This app is not directed at any particular age group (such as children) and has no features that ask for a name or date of birth. We do not knowingly collect personal information from children under 13.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>Governing law and requests</h2>
+    <p>This policy is governed by the laws of Japan. If you would like to request disclosure, correction, or suspension of use of information about you, please contact us using the details in section 13.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>Diagnostics and crash data</h2>
+    <p>The app does not include the developer's own analytics or crash reporting SDK, but anonymized diagnostic information may be collected through Apple's standard crash reporting.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12</span>Changes to this policy</h2>
+    <p>We may change this policy due to changes in law or new features. When we do, we will update the "Last updated" date on this page and, for important changes related to ads, purchases, or syncing, we will make efforts to notify you within the app as well.</p>
+    <p class="soft">This policy is available in Japanese and English. If there is any discrepancy, the Japanese version prevails.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">13</span>Contact</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays (developer of Stadiary)</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">Run by an independent developer based in Japan. Please send questions or bug reports about this app to the address below.</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+  </div>
+
+  <footer>
+    <span>Stadiary プライバシーポリシー / Stadiary Privacy Policy</span>
+    <span>最終更新 / Last updated: 2026-11-26</span>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="iPhoneアプリ「Stadiary ― スタジアムコレクション」のサポート / Support for the iPhone app Stadiary">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Stadiary Support</title>
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  :root{
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --surface-line: #e2e6eb;
+    --ink: #0e1317;
+    --ink-soft: #5c6773;
+    --ink-faint: #8a939c;
+    --teal: #0b57d0;
+    --teal-deep: #0c3c8c;
+    --teal-wash: #e6eefb;
+    --coral: #0f6b43;
+    --coral-wash: #e3f1e9;
+    --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+    --font-body: "Noto Sans JP", "Hiragino Sans", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #0b0d10;
+      --surface: #171a1f;
+      --surface-line: #2a2f36;
+      --ink: #eef3f0;
+      --ink-soft: #b6c4bd;
+      --ink-faint: #7d8d86;
+      --teal: #7aa7ff;
+      --teal-deep: #cfe0ff;
+      --teal-wash: #1a2740;
+      --coral: #6fd19a;
+      --coral-wash: #17301f;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #0b0d10;
+    --surface: #171a1f;
+    --surface-line: #2a2f36;
+    --ink: #eef3f0;
+    --ink-soft: #b6c4bd;
+    --ink-faint: #7d8d86;
+    --teal: #7aa7ff;
+    --teal-deep: #cfe0ff;
+    --teal-wash: #1a2740;
+    --coral: #6fd19a;
+    --coral-wash: #17301f;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.85;
+    padding-inline: 20px;
+    padding-block: 40px;
+  }
+  main{
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .mark{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom: 28px;
+  }
+  .mark svg{ width:44px; height:44px; flex-shrink:0; }
+  .mark .name{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--teal-deep);
+    letter-spacing: .02em;
+  }
+  .mark .sub{
+    font-size: .78rem;
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    letter-spacing: .04em;
+  }
+
+  header.hero{
+    border-bottom: 1px solid var(--surface-line);
+    padding-bottom: 28px;
+    margin-bottom: 32px;
+  }
+  h1{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.6rem, 5vw, 2.15rem);
+    color: var(--ink);
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px 20px;
+    font-size: .85rem;
+    color: var(--ink-soft);
+  }
+  .meta span{ font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink-faint); }
+
+  .lede{
+    background: var(--teal-wash);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    color: var(--ink);
+    font-size: .96rem;
+    margin-bottom: 36px;
+  }
+  .lede strong{ color: var(--teal-deep); }
+
+  section{
+    margin-bottom: 34px;
+  }
+  section h2{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--teal-deep);
+    display:flex;
+    align-items:baseline;
+    gap: 10px;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  section h2 .num{
+    font-family: var(--font-mono);
+    font-size: .78rem;
+    color: var(--coral);
+    background: var(--coral-wash);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-variant-numeric: tabular-nums;
+  }
+  section p{ margin: 0 0 12px; color: var(--ink); max-width: 62ch; }
+  section p.soft{ color: var(--ink-soft); font-size: .92rem; }
+  section ul{ margin: 0 0 12px; padding-left: 1.3em; }
+  section li{ margin-bottom: 8px; max-width: 60ch; }
+  section li::marker{ color: var(--teal); }
+
+  .card{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card + .card{ margin-top: 12px; }
+  .card .label{
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 4px;
+  }
+  .card .value{ color: var(--ink); font-size: .95rem; }
+
+  a{ color: var(--teal); text-decoration-color: var(--surface-line); text-underline-offset: 3px; }
+  a:hover{ text-decoration-color: var(--teal); }
+
+  .contact{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 16px;
+    padding: 24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    align-items:center;
+    justify-content: space-between;
+  }
+  .contact .who{ font-family: var(--font-display); font-weight:700; font-size:1.05rem; }
+  .contact .mail{
+    font-family: var(--font-mono);
+    font-size: .95rem;
+    color: var(--teal-deep);
+    background: var(--teal-wash);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+
+  footer{
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--surface-line);
+    color: var(--ink-faint);
+    font-size: .8rem;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .langs{ display:flex; gap:8px; margin: -12px 0 28px; font-size:.85rem; }
+  .langs a{ padding:4px 12px; border:1px solid var(--surface-line); border-radius:999px; text-decoration:none; background:var(--surface); }
+  .en-block{ margin-top: 56px; padding-top: 36px; border-top: 2px solid var(--surface-line); }
+  .en-block h1{ font-family: var(--font-body); }
+
+  @media (max-width: 480px){
+    .contact{ flex-direction:column; align-items:flex-start; }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <div class="mark">
+    <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="2" y="2" width="40" height="40" rx="11" fill="#0b57d0"/>
+      <rect x="9" y="13" width="26" height="18" rx="3" fill="#0f6b43" stroke="#ffffff" stroke-width="1.6"/>
+      <line x1="22" y1="13" x2="22" y2="31" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="22" cy="22" r="3.6" stroke="#ffffff" stroke-width="1.4" fill="none"/>
+    </svg>
+    <div>
+      <div class="name">Stadiary ― スタジアムコレクション</div>
+      <div class="sub">com.colorofdays.stadiary</div>
+    </div>
+  </div>
+
+  <nav class="langs" aria-label="Language">
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+
+  <div id="ja" lang="ja">
+  <header class="hero">
+    <h1>サポート</h1>
+    <div class="meta"><span>開発 colorofdays(個人開発)</span></div>
+  </header>
+
+  <div class="lede">Stadiaryは、サッカーのスタジアムを集める図鑑アプリです。観戦した日の写真を選ぶと、撮影日と場所から会場の候補が出て、Jリーグと海外5大リーグの図鑑が埋まっていきます。使い方で困ったときや不具合に気づいたときは、下記までご連絡ください。</div>
+
+  <section>
+    <h2><span class="num">01</span>お問い合わせ</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays(Stadiary 開発者)</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">個人開発者(日本在住)が運営しています。返信まで数日いただくことがあります。</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>よくある質問</h2>
+    <div class="card">
+      <div class="label">会場の候補が出ない</div>
+      <div class="value">写真に撮影場所(位置情報)が記録されていない場合は、候補が出ません。そのときは「一覧から会場を選ぶ」で選んでください。iPhoneのカメラで撮影場所を記録するには、「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「カメラ」を「使用中のみ」にします。</div>
+    </div>
+    <div class="card">
+      <div class="label">広告を消すには</div>
+      <div class="value">プレミアム(買い切り・アプリ内課金)をご購入いただくと、広告は表示されなくなります。</div>
+    </div>
+    <div class="card">
+      <div class="label">機種変更でプレミアムが外れた</div>
+      <div class="value">購入時と同じApple Accountでサインインし、アプリの「設定」→「購入を復元する」を押すと、追加料金なしで元に戻ります。</div>
+    </div>
+    <div class="card">
+      <div class="label">機種変更で記録を引き継ぐには</div>
+      <div class="value">「設定」→「iCloudで同期」をオンにすると、同じApple IDのiPhoneに記録と写真が引き継がれます。「バックアップを書き出す」で保存したファイルを、新しいiPhoneで「バックアップを読み込む」こともできます。</div>
+    </div>
+    <div class="card">
+      <div class="label">写真は外部に送られますか</div>
+      <div class="value">送られません。写真の読み取りや会場の判定は、すべてお使いの端末内で行います。iCloudで同期をオンにした場合だけ、あなた自身のiCloudに保存されます。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>プライバシーポリシー</h2>
+    <p><a href="privacy.html">Stadiary プライバシーポリシー</a></p>
+  </section>
+  </div>
+
+  <div id="en" lang="en" class="en-block">
+  <header class="hero">
+    <h1>Support</h1>
+    <div class="meta"><span>Developer: colorofdays (independent developer)</span></div>
+  </header>
+
+  <div class="lede">Stadiary is a collection app for football stadiums. Choose photos from the day of a match, and the app suggests the venue from the photo's date and location, filling in your collection of J.League and Europe's top five leagues. If you have a question or find a bug, please contact us below.</div>
+
+  <section>
+    <h2><span class="num">01</span>Contact</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays (developer of Stadiary)</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">Run by an independent developer based in Japan. A reply may take a few days.</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>FAQ</h2>
+    <div class="card">
+      <div class="label">No venue suggestions appear</div>
+      <div class="value">If a photo has no location recorded, no suggestions are shown. Choose the venue from the list instead. To record location in iPhone photos, set Settings → Privacy &amp; Security → Location Services → Camera to "While Using the App".</div>
+    </div>
+    <div class="card">
+      <div class="label">How do I remove ads?</div>
+      <div class="value">Purchase Premium (one-time in-app purchase) and ads are no longer shown.</div>
+    </div>
+    <div class="card">
+      <div class="label">Premium disappeared after changing devices</div>
+      <div class="value">Sign in with the same Apple Account you used to purchase, then tap Settings → "Restore Purchases" in the app. It is restored at no extra cost.</div>
+    </div>
+    <div class="card">
+      <div class="label">Moving my records to a new iPhone</div>
+      <div class="value">Turn on Settings → "Sync with iCloud" to carry your records and photos over to iPhones using the same Apple ID. You can also export a backup file and import it on the new iPhone.</div>
+    </div>
+    <div class="card">
+      <div class="label">Are my photos sent anywhere?</div>
+      <div class="value">No. Reading photos and finding venues are done on your device. Only if you turn on iCloud sync are they stored in your own iCloud.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>Privacy Policy</h2>
+    <p><a href="privacy.html#en">Stadiary Privacy Policy</a></p>
+  </section>
+  </div>
+
+  <footer>
+    <span>Stadiary サポート / Stadiary Support</span>
+    <span>© 2026 colorofdays</span>
+  </footer>
+</main>
+</body>
+</html>
