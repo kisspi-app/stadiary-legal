@@ -7,8 +7,6 @@
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Stadiary Support</title>
 
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
 <style>
   :root{
     --bg: #f7f8fa;
@@ -22,9 +20,9 @@
     --teal-wash: #e6eefb;
     --coral: #0f6b43;
     --coral-wash: #e3f1e9;
-    --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
-    --font-body: "Noto Sans JP", "Hiragino Sans", sans-serif;
-    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --font-display: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    --font-body: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -260,19 +258,27 @@
     <h2><span class="num">02</span>よくある質問</h2>
     <div class="card">
       <div class="label">会場の候補が出ない</div>
-      <div class="value">写真に撮影場所(位置情報)が記録されていない場合は、候補が出ません。そのときは「一覧から会場を選ぶ」で選んでください。iPhoneのカメラで撮影場所を記録するには、「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「カメラ」を「使用中のみ」にします。</div>
+      <div class="value">写真に撮影場所(位置情報)が記録されていない場合は、候補が出ません。そのときは「一覧から会場を選ぶ」で選んでください。iPhoneのカメラで撮影場所を記録するには、「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「カメラ」を「このAppの使用中のみ許可」にし、「正確な位置情報」もオンにしておくと、候補が出やすくなります。</div>
     </div>
     <div class="card">
-      <div class="label">広告を消すには</div>
-      <div class="value">プレミアム(買い切り・アプリ内課金)をご購入いただくと、広告は表示されなくなります。</div>
+      <div class="label">無料版とプレミアムの違い</div>
+      <div class="value">無料版では、Jリーグの会場・ライトのデザイン・推しカラー・地図と統計・iCloud同期とバックアップが使え、写真は1会場につき5枚まで登録できます。プレミアム(買い切り・アプリ内課金)にすると、海外5大リーグの会場とデザイン3種(ダーク・カラー・ナイター)が使えるようになり、写真は無制限、広告も表示されなくなります。</div>
     </div>
     <div class="card">
       <div class="label">機種変更でプレミアムが外れた</div>
-      <div class="value">購入時と同じApple Accountでサインインし、アプリの「設定」→「購入を復元する」を押すと、追加料金なしで元に戻ります。</div>
+      <div class="value">購入時と同じAppleアカウントでサインインし、アプリの「設定」→「購入を復元する」を押すと、追加料金なしで元に戻ります。</div>
     </div>
     <div class="card">
       <div class="label">機種変更で記録を引き継ぐには</div>
-      <div class="value">「設定」→「iCloudで同期」をオンにすると、同じApple IDのiPhoneに記録と写真が引き継がれます。「バックアップを書き出す」で保存したファイルを、新しいiPhoneで「バックアップを読み込む」こともできます。</div>
+      <div class="value">「設定」→「iCloudで同期」をオンにすると、同じAppleアカウントのiPhoneに記録と写真が引き継がれます。「バックアップを書き出す」で保存したファイルを、新しいiPhoneで「バックアップを読み込む」こともできます。</div>
+    </div>
+    <div class="card">
+      <div class="label">iCloud同期がうまくいかない</div>
+      <div class="value">iPhoneの「設定」→［ご自身の名前］→「iCloud」で、iCloudがオンになっているか、iCloudの空き容量が足りているかをご確認ください。アプリの「iCloudで同期」は、切りかえたあと、次にアプリを開いたときから反映されます。</div>
+    </div>
+    <div class="card">
+      <div class="label">記録や写真を消すには</div>
+      <div class="value">訪問の記録は、スタジアム情報の「訪問の記録」から開いて「この訪問を削除する」で消せます(写真も一緒に消えます)。写真だけを消すときは、写真ビューアのごみ箱ボタンを押します。iCloudに残ったデータは、iPhoneの「設定」→［ご自身の名前］→「iCloud」→「ストレージを管理」から削除できます。</div>
     </div>
     <div class="card">
       <div class="label">写真は外部に送られますか</div>
@@ -309,11 +315,11 @@
     <h2><span class="num">02</span>FAQ</h2>
     <div class="card">
       <div class="label">No venue suggestions appear</div>
-      <div class="value">If a photo has no location recorded, no suggestions are shown. Choose the venue from the list instead. To record location in iPhone photos, set Settings → Privacy &amp; Security → Location Services → Camera to "While Using the App".</div>
+      <div class="value">If a photo has no location recorded, no suggestions are shown. Choose the venue from the list instead. To record location in iPhone photos, set Settings → Privacy &amp; Security → Location Services → Camera to "While Using the App" and turn on "Precise Location". This makes suggestions more likely to appear.</div>
     </div>
     <div class="card">
-      <div class="label">How do I remove ads?</div>
-      <div class="value">Purchase Premium (one-time in-app purchase) and ads are no longer shown.</div>
+      <div class="label">Free version vs. Premium</div>
+      <div class="value">The free version includes J.League venues, the Light design, your team color, Map &amp; Stats, and iCloud sync and backups, with up to 5 photos per venue. Premium (one-time in-app purchase) adds venues from Europe's top five leagues and three more designs (Dark, Color, Night), removes the photo limit, and removes ads.</div>
     </div>
     <div class="card">
       <div class="label">Premium disappeared after changing devices</div>
@@ -321,7 +327,15 @@
     </div>
     <div class="card">
       <div class="label">Moving my records to a new iPhone</div>
-      <div class="value">Turn on Settings → "Sync with iCloud" to carry your records and photos over to iPhones using the same Apple ID. You can also export a backup file and import it on the new iPhone.</div>
+      <div class="value">Turn on Settings → "Sync with iCloud" to carry your records and photos over to iPhones using the same Apple Account. You can also export a backup file and import it on the new iPhone.</div>
+    </div>
+    <div class="card">
+      <div class="label">iCloud sync isn't working</div>
+      <div class="value">On your iPhone, check Settings → [your name] → iCloud to make sure iCloud is on and you have enough iCloud storage. Changes to "Sync with iCloud" in the app take effect the next time you open the app.</div>
+    </div>
+    <div class="card">
+      <div class="label">Deleting records and photos</div>
+      <div class="value">Open a visit from "Visit records" on the stadium page and delete it (its photos are deleted too). To delete just a photo, use the trash button in the photo viewer. Data left in iCloud can be deleted from Settings → [your name] → iCloud → Manage Storage.</div>
     </div>
     <div class="card">
       <div class="label">Are my photos sent anywhere?</div>
